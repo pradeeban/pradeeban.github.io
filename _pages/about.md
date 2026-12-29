@@ -17,6 +17,7 @@ Before joining UAA, I was a Postdoctoral Researcher at the Department of Biomedi
 
 News
 ======
+**December 29, 2026:** Our paper on [Diomede](https://github.com/KathiraveluLab/Diomede/) has been accepted for publication in the [Journal of Imaging Informatics (JIIM)](https://siim.org/resources/publications/journal-of-imaging-informatics/). Congratulations, Jessi and team!
 
 **July 10, 2026:** Our papers on [IGUANA](https://github.com/KathiraveluLab/IGUANA/) and [PORTO](https://github.com/KathiraveluLab/PORTO/) have been accepted for publication in the [IEEE ISSE Conference](https://ieeeisse.org/2026). 
 
