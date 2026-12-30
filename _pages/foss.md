@@ -23,9 +23,3 @@ This presentation introduces [GSoC](https://summerofcode.withgoogle.com/) based 
 
 Please note the contributor application deadline is usually around the first week of April. Please follow the [timeline](https://developers.google.com/open-source/gsoc/timeline) and submit your project proposals on the GSoC site.
 
-## Community Bonding Period?
-
-I also have a "Part-II" presentation. This brief presentation specifically targets contributors who have just been accepted into GSoC, so it is for the so-called Community Bonding period.
-
-<iframe src="../../files/GSoC-Part-II.pdf" width="100%" height="460px"></iframe>
-
